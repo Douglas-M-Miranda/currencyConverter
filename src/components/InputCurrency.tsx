@@ -12,8 +12,8 @@ export interface ICountries {
 function InputCurrency({ base, target }: ICountries) {
     const [amount, setAmount] = useState<number | null>(null);
     const [error, setError] = useState("");
-    const [converted, setConverted] = useState<number | null>(null);
-    const [rateTarget, setRateTarget] = useState<number | null>(null);
+    const [converted, setConverted] = useState<number>(0);
+    const [rateTarget, setRateTarget] = useState<number>(0);
 
     async function handleConvert() {
         try {
